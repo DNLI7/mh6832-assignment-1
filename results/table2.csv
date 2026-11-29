@@ -1,0 +1,3 @@
+policy,N,lower_fraction,upper_fraction,mean_weeks
+ES greedy,20000,0.5974,0.4026,43.7552
+epsilon=0.30,20000,0.64425,0.35575,38.52315
